@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>My Valentine Surprise 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --rose: #e8a0a8;
+      --rose-deep: #c76b7a;
+      --cream: #fff5f6;
+      --ink: #3d2c2e;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(165deg, #fff5f7 0%, #ffe4e9 35%, #ffd4dc 70%, #f0c8d0 100%);
+      font-family: 'Quicksand', sans-serif;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(255, 182, 193, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255, 192, 203, 0.25) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      max-width: 520px;
+    }
+
+    .heart-float {
+      font-size: 1.5rem;
+      opacity: 0.6;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .heart-float:nth-child(2) { animation-delay: 0.5s; }
+    .heart-float:nth-child(3) { animation-delay: 1s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      font-weight: 600;
+      color: var(--rose-deep);
+      margin: 1rem 0 0.5rem;
+      line-height: 1.3;
+      text-shadow: 0 2px 20px rgba(199, 107, 122, 0.2);
+    }
+
+    .letter {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: var(--ink);
+      opacity: 0.95;
+      margin-top: 1.5rem;
+      text-align: center;
+    }
+
+    .letter p {
+      margin-bottom: 1rem;
+    }
+
+    .letter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .letter .greeting {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-style: italic;
+      color: var(--rose-deep);
+      margin-bottom: 1.25rem;
+    }
+
+    .letter .sign-off {
+      margin-top: 1.5rem;
+      font-style: italic;
+      color: var(--rose-deep);
+    }
+
+    a.back {
+      display: inline-block;
+      margin-top: 2rem;
+      font-size: 1rem;
+      color: var(--rose-deep);
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      min-height: 44px;
+      min-width: 44px;
+      border-radius: 999px;
+      border: 2px solid var(--rose);
+      transition: background 0.2s, color 0.2s;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a.back:hover {
+      background: var(--rose);
+      color: white;
+    }
+
+    .media-section {
+      margin: 1.5rem 0;
+      width: 100%;
+    }
+
+    .media-section img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(199, 107, 122, 0.25);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .media-section video {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(199, 107, 122, 0.25);
+      display: block;
+      margin: 1.5rem auto 0;
+      background: #000;
+    }
+
+    .media-section .label {
+      font-size: 0.95rem;
+      color: var(--rose-deep);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="heart-float">💕 💗 💕</p>
+    <h1>My love letter to you💖</h1>
+
+    <div class="media-section">
+      <p class="label">Us 💕</p>
+      <img src="us.jpg" alt="A photo of us" onerror="this.onerror=null; this.src='us.png';">
+    </div>
+
+    <div class="letter">
+      <p class="greeting">My Love,</p>
+      <p>From the moment you walked into my life, everything has felt brighter, warmer, and more meaningful. You are my safe place, my greatest adventure, and the reason I believe in love with all my heart.</p>
+      <p>Every smile you share feels like sunshine, every laugh like music, and every moment with you is a memory I treasure. I love the way you inspire me to be better, the way you understand me without words, and the way you make even ordinary days feel extraordinary.</p>
+      <p>On this Valentine's Day, I want you to know that my heart belongs to you completely. I promise to keep cherishing you, supporting you, and loving you more deeply with each passing day.</p>
+      <p>You are my forever Valentine, and I am endlessly grateful for you.</p>
+      <p class="sign-off">With all my love, Yadhir</p>
+    </div>
+
+    <div class="media-section">
+      <p class="label">A little video for you</p>
+      <video src="video.mp4" controls playsinline poster="">
+        Your browser doesn't support video. Try opening in Chrome or Edge.
+      </video>
+    </div>
+
+    <a href="index.html" class="back" id="backLink">← Back to the main page</a>
+  </div>
+  <script>
+    (function() {
+      let audioCtx = null;
+      function getAudioContext() {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        return audioCtx;
+      }
+      function ensureAudioReady() {
+        const ctx = getAudioContext();
+        if (ctx.state === 'suspended') return ctx.resume();
+        return Promise.resolve();
+      }
+      function playTone(freq, duration, startTime, volume) {
+        volume = volume || 0.15;
+        const ctx = getAudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.frequency.value = freq;
+        osc.type = 'sine';
+        gain.gain.setValueAtTime(0, startTime);
+        gain.gain.linearRampToValueAtTime(volume, startTime + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+        osc.start(startTime);
+        osc.stop(startTime + duration);
+      }
+      function playButtonClick() {
+        ensureAudioReady().then(() => {
+          playTone(523.25, 0.06, 0, 0.12);
+        });
+      }
+      document.getElementById('backLink').addEventListener('click', function() {
+        playButtonClick();
+      });
+    })();
+  </script>
+</body>
+</html>
